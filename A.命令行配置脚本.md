@@ -32,6 +32,7 @@
 ||[ros_firewall_ipv6.pppoe.expert.conf](./src/firewall/ros_firewall_ipv6.pppoe.expert.conf)|PPPoE 模式，IPv6 高级防火墙，内网 DNS ，Fasttrack 关闭，DDoS 防御|官方硬件 / CHR|
 |-|-|-|-|
 |[system](./src/system)|[ros_sys_hardened.conf](./src/system/ros_sys_hardened.conf)|系统安全增强脚本|官方硬件 / CHR|
+||[ros_sys_upgrade_worker.conf](./src/system/ros_sys_upgrade_worker.conf)|系统自动更新脚本|官方硬件 / CHR|
 |-|-|-|-|
 |[qos](./src/qos)|[ros_qos_cake.conf](./src/qos/ros_qos_cake.conf)|CAKE 算法的 QoS 配置脚本|官方硬件 / CHR|
 ||[ros_qos_fq_codel.conf](./src/qos/ros_qos_fq_codel.conf)|Fq-CoDel 算法的 QoS 配置脚本|官方硬件 / CHR|
@@ -42,8 +43,6 @@
 |[email](./src/email)|[ros_email_log_worker.conf](./src/email/ros_email_log_worker.conf)|日志收集邮件 推送脚本|官方硬件 / CHR|
 ||[ros_email_res_worker.native.conf](./src/email/ros_email_res_worker.native.conf)|资源状态邮件 推送脚本|官方硬件|
 ||[ros_email_res_worker.chr.conf](./src/email/ros_email_res_worker.chr.conf)|资源状态邮件 推送脚本|CHR|
-|-|-|-|-|
-|[upgrade](./src/upgrade)|[ros_sys_upgrade_worker.conf](./src/upgrade/ros_sys_upgrade_worker.conf)|系统自动更新脚本|官方硬件 / CHR|
 |-|-|-|-|
 |[shortcut](./src/shortcut)|[ros_official_init_script.conf](./src/shortcut/ros_official_init_script.conf)|官方硬件自带的初始化脚本，仅供研究|官方硬件|
 ||[ros_shortcut.native.dhcp.basic.conf](./src/shortcut/ros_shortcut.native.dhcp.basic.conf)|官方硬件配置脚本，DHCP 模式，初级防火墙，暂不支持配置 IPv6 |官方硬件|
